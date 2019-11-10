@@ -2,6 +2,8 @@
 
 Updates:
 - Addition of ?changelog
+- Planets!
+?moon, ?earth, ?mars, ?kepler22b, ?sun
 
 Bug Fixes:
 - None!
