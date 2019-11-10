@@ -1,7 +1,6 @@
-M.A.R.S. stands for Moderation, Applications, Ranks, and Search.
+M.A.R.S. stands for Moderation, Announcements, Ranks, and Search.
 
-Moderation, ranks, and searching are all currently completed in MARS Bot.
-Applications are soon to come.
+All of these are currently completed in MARS Bot.
 ***
 MARS Bot uses Botghost to host itself, it has loads of commands such as:
 
