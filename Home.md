@@ -1,4 +1,4 @@
-M.A.R.S. stands for Moderation, Announcements, Ranks, and Search.
+M.A.R.S. stands for Moderation, Announcements, Ranks, and Solutions.
 
 All of these are currently completed in MARS Bot.
 ***
