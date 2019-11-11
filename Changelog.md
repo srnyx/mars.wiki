@@ -13,11 +13,13 @@ _Get the link to our wiki page if you need help!_
 
 _Use to promote or demote someone to a certain rank (must have Administrator permission)._
 
+- More planets! ?saturn ?neptune ?uranus
+
 ### Bug Fixes:
 - None!
 
 
-# Version **1.0**
+# Version 1.0
 
 ### Updates:
 - Addition of ?changelog
