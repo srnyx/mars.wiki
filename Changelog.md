@@ -9,6 +9,10 @@ _Want to report a bug/issue? Or have a new feature you want? Use this to know th
 
 _Get the link to our wiki page if you need help!_
 
+- Additon of ?promote and ?demote
+
+_Use to promote or demote someone to a certain rank (must have Administrator permission)._
+
 ### Bug Fixes:
 - None!
 
