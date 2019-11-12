@@ -15,6 +15,10 @@ _Use to promote or demote someone to a certain rank (must have Administrator per
 
 - More planets! ?saturn ?neptune ?uranus
 
+- Addition of ?tableflip, ?unflip, and ?shrug
+
+__(╯°□°）╯︵ ┻━┻ and ┬─┬ ノ( ゜-゜ノ) and ¯\_(ツ)_/¯__
+
 ### Bug Fixes:
 - None!
 
