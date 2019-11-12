@@ -17,7 +17,7 @@ _Use to promote or demote someone to a certain rank (must have Administrator per
 
 - Addition of ?tableflip, ?unflip, and ?shrug
 
-__(╯°□°）╯︵ ┻━┻ and ┬─┬ ノ( ゜-゜ノ) and ¯\_(ツ)_/¯__
+`(╯°□°）╯︵ ┻━┻ and ┬─┬ ノ( ゜-゜ノ) and ¯\_(ツ)_/¯`
 
 ### Bug Fixes:
 - None!
