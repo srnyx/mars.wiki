@@ -5,6 +5,9 @@
 
 _Get the Minecraft server IP and version for MCMU. Get the official Roblox group for WITHER's Hangout._
 
+### Bug Fixes:
+- None!
+
 
 # Version 1.1
 
