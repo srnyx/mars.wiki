@@ -1,3 +1,11 @@
+# Version 1.2
+
+### Updates:
+- Addition of ?minecraft (MCMU) and ?roblox (WH)
+
+_Get the Minecraft server IP and version for MCMU. Get the official Roblox group for WITHER's Hangout._
+
+
 # Version 1.1
 
 ### Updates:
