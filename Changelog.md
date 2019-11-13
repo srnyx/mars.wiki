@@ -1,3 +1,12 @@
+# Version 1.3
+
+### Updates:
+- None!
+
+### Bug Fixes:
+- Actually added ?minecraft and ?roblox, sorry!
+
+
 # Version 1.2
 
 ### Updates:
