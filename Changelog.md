@@ -1,3 +1,16 @@
+# Version 1.4
+
+### Updates:
+- Addition of ?coinflip
+
+_Flip a coin, see what you get!_
+
+### Bug Fixes:
+- Addition of ?8ball
+
+_Ask it a question and it'll tell you your verdict!_
+
+
 # Version 1.3
 
 ### Updates:
