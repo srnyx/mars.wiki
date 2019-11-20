@@ -23,17 +23,38 @@ Main Commands:
 Fun Commands:
 - ?noob - Am I?
 - ?forums - Get the link to the server forums
-- ?apply - Send mod's app
+- ?apply - Send a moderator application for MCMU.
 - ?rekt - "Get rekt on" someone
 - ?creeper - Did you get blown up?
 - ?roulette - Will you win, or will you die?
 - ?death - How did you die?
-- ?kill - kill someone
-- ?icon - get server icon
-- ?pfp - get ur pfp
-- ?info - get member count
-- ?roll - roll between 1 and 10
-- ?server - get the server invite
-- ?changelog - change log of bot
+- ?kill - Kill someone you hate.
+- ?icon - Get the server-you-are-currently-in's icon.
+- ?pfp - Get your Discord profile picture.
+- ?info - Get info about the server you are in.
+- ?roll - Roll a number between 1 and 10.
+- ?server - Get the invite link for MCMU.
+- ?changelog - Official bot changelog.
+- ?cmds - Get old commands page.
+- ?cmds2 - Get the old second help page.
+- ?mars - Mars facts.
+- ?earth - Earth facts.
+- ?moon - Moon facts.
+- ?kepler22b - Kepler22b facts.
+- ?sun - Sun facts.
+- ?planets - Get all the planets.
+- ?feedback - Feedback help.
+- ?wiki - MARS Bot wiki page.
+- ?saturn - Saturn facts.
+- ?neptune - Neptune facts.
+- ?uranus - Uranus facts.
+- ?tableflip - ARGHHHH!
+- ?unflip - I did nothing...
+- ?shrug - Eh, whatever...
+- ?minecraft - Minecraft server.
+- ?roblox - WH Roblox group.
+- ?coinflip - Flip a coin.
+- ?8ball - Let the bot decide something!
+- ?support - Support MARS Bot and further development!
 
 Suggest your command ideas here: https://github.com/GITVenox/mars/issues
