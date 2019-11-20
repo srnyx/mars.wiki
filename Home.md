@@ -4,7 +4,7 @@ All of these are currently completed in MARS Bot.
 ***
 MARS Bot uses Botghost to host itself, it has loads of commands such as:
 
-Main Commands:
+Built-In Commands:
 - ?ban <@user> <reason> - Bans a user from the server 
 - ?kick <@user> <reason> - Kicks a user from the server 
 - ?mute <@user> - Mutes a user in the server 
