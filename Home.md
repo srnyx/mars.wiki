@@ -20,7 +20,7 @@ Built-In Commands:
 - ?rank - Displays your current level, rank and experience.
 - ?levels - Your servers level leaderboard.
 
-Fun Commands:
+Custom Commands:
 - ?noob - Am I?
 - ?forums - Get the link to the server forums
 - ?apply - Send a moderator application for MCMU.
