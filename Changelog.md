@@ -1,3 +1,12 @@
+# Version 1.5
+
+### Updates:
+- None!
+
+### Bug Fixes:
+- Changed/fixed/added ?changelog, ?wiki and ?support URLs
+
+
 # Version 1.4
 
 ### Updates:
