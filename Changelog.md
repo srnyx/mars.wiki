@@ -23,6 +23,9 @@ _Fortnite: ?fortnite <username> <platform>_
 
 _Apex Legends: ?apex <username> <platform>_
 
+### Bug Fixes:
+- None!
+
 
 # Version 1.5
 
