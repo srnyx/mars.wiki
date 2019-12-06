@@ -3,14 +3,23 @@
 ### Updates:
 - Premium features!
 _New status, YouTube notifications, Twitter notifications, Reddit notifications, Twitch.tv notifications, timed messages, economy, music, trivia, weather, translator, fortnite stats, apex legends stats
+
 Status: Type ?help for commands! Managed by @srnyx#2141
+
 Timed messages: none
+
 Economy: disabled
+
 Music: ?play <song>, ?skip, ?stop, ?np, ?q, ?pause, ?resume, ?volume <1-10>
+
 Trivia: ?trivia <start | join>
+
 Weather: ?weather <city/town>
+
 Translator: ?translate <target language> <message>
+
 Fortnite: ?fortnite <username> <platform>
+
 Apex Legends: ?apex <username> <platform>_
 
 
