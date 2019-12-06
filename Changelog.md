@@ -2,7 +2,7 @@
 
 ### Updates:
 - Premium features!
-_New status, YouTube notifications, Twitter notifications, Reddit notifications, Twitch.tv notifications, timed messages, economy, music, trivia, weather, translator, fortnite stats, apex legends stats
+New status, YouTube notifications, Twitter notifications, Reddit notifications, Twitch.tv notifications, timed messages, economy, music, trivia, weather, translator, fortnite stats, apex legends stats
 
 Status: Type ?help for commands! Managed by @srnyx#2141
 
@@ -20,7 +20,7 @@ Translator: ?translate <target language> <message>
 
 Fortnite: ?fortnite <username> <platform>
 
-Apex Legends: ?apex <username> <platform>_
+Apex Legends: ?apex <username> <platform>
 
 
 # Version 1.5
