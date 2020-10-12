@@ -1,4 +1,4 @@
-M.A.R.S. stands for Moderation, Automation, and Rank Solutions.
+M.A.R.S. stands for Moderation, Administration, Roles, and Security.
 
 All of these are currently completed in MARS Bot.
 ***
