@@ -1,6 +1,7 @@
 M.A.R.S. stands for Moderation, Administration, Roles, and Security.
 
 All of these are currently completed in MARS Bot.
+
 **Bot invite:** [https://discord.com/api/oauth2/authorize?client_id=633461362734923811&permissions=8&scope=bot](https://discord.com/api/oauth2/authorize?client_id=633461362734923811&permissions=8&scope=bot)
 ***
 MARS Bot uses Botghost to host itself, it has loads of commands such as:
