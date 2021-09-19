@@ -5,7 +5,7 @@
 
 _New status, YouTube notifications, Twitter notifications, Reddit notifications, Twitch.tv notifications, timed messages, economy, music, trivia, weather, translator, fortnite stats, apex legends stats_
 
-_Status: Type ?help for commands! Managed by @srnyx#2141_
+_Status: Type ?help for commands! Managed by @srnyx#0001_
 
 _Timed messages: none_
 
